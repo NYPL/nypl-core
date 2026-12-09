@@ -1,5 +1,14 @@
 # CHANGELOG
 
+### v2.43
+- Update collection mapping to include own code
+
+### v2.42
+- Updates some labels and collection access types in locations
+
+### v2.41
+- Add hd: prefixes to Harvard HD customer codes
+
 ### v2.40
 - Set some locations as having delivery-location-type "Staff"
 
