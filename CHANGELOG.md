@@ -1,5 +1,9 @@
 # CHANGELOG
 
+### v2.44
+- Make several locations have deliveryLocationType 'Staff'
+- Sync recap-customer-codes with the cross-partner spreadsheet (removing 17 deprecated codes and updating the deliverableTo for 48 codes)
+
 ### v2.43
 - Update collection mapping to include own code
 
