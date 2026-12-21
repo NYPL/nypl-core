@@ -15,7 +15,7 @@ CF,CF,Cold Storage Film,,false,0002
 CH,CH,CH,,false,0002
 CI,CI,Interlibary Loan,,false,0002
 CJ,CJ,Journalism Library,,false,0002
-CL,CL,CL,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;OA;OC;OL;ON;OW;OD;OE,false,0002
+CL,CL,CL,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;OA;OC;OL;ON;OW;OD;OE,true,0002
 CM,CM,Master Microfilm,,false,0002
 CR,CR,Columbia Restricted,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;OA;OC;OL;ON;OW;OD;OE,true,0002
 CS,CS,Shipping & Receiving,,false,0002
@@ -41,14 +41,14 @@ JS,JS,SIBL De-duping candidates,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;
 LE,LE,Lehman Library,,false,0002
 ML,ML,Mathematics Library,,false,0002
 MP,MP,Monographic Processing,,false,0002
-MR,MR,Music & Arts Library,NP,false,0002
+MR,MR,Music & Arts Library,NP,true,0002
 MZ,MZ,ReCAP Coordinator,,false,0002
 NA,NA,NA,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;IN;OA;OC;OL;ON;OW;OZ;OP;OM;OI;OD;OE,true,0001
 NB,NB,SIBL,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;IN;OA;OC;OL;ON;OW;OZ;OP;OM;OI;OD;OE,true,0001
 NC,NC,LSC BookOps Cataloging,,false,0001
 ND,ND,SASB Map Division,NC;ND;NI;NK;NX;NY;OZ;OI;OL,false,0001
 NE,NE,NYPL Inter-Library Loan,,false,0001
-NF,,,,,
+NF,,,,false,
 NG,NG,SASB Art Division,,false,0001
 NH,NH,SASB Rose Main Reading Room,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NN;NO;NP;NR;NS;NT;NV;NX;NY;NZ;SA;SM;SP;SR;IN;OA;OC;OL;ON;OW;OZ;OP;OM;OI;OD;OE,true,0001
 NI,NI,LSC Special Formats Processing,,false,0001
@@ -61,7 +61,7 @@ NO,NO,SASB Manuscripts and Archives,NO;NC;NI;NK;NY;OL,false,0001
 NP,NP,LPA,NP;NC;NE;NK;NI;NT;NV;NY;NX;IN;OI;OL;OP,true,0001
 NQ,NQ,SASB Restricted,NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NO;NR;NT;NX;NY;NZ;OZ;OA;OC;OL;ON;OW;OI;OD;OE,true,0001
 NR,NR,SASB Rare Book Division,,false,0001
-NS,NS,Schomburg Center MARB,NS;NC;NI;NK;NX;IN;SA;SM;SP;NY;SR;OL;OM,false,0001
+NS,NS,Schomburg Center MARB,NS;NC;NI;NK;NX;IN;SA;SM;SP;NY;SR;OL;OM,true,0001
 NT,NT,Permissions & Reproduction Services (SASB),,false,0001
 NU,NU,LBL Restricted,NU;NK;NO;NY;OL;OX,false,0001
 NV,NV,LPA TOFT,NP;NC;NI;NK;NV;NY;OL,false,0001
@@ -96,7 +96,7 @@ PN,PN,Lewis Library,,true,0003
 PQ,PQ,Plasma Physics Library,,true,0003
 PS,PS,Lewis Library Rare,,false,0003
 PT,PT,Engineering Library,,true,0003
-PV,PV,PV,NG,false,0003
+PV,PV,PV,NG,true,0003
 PW,PW,Architecture Library,,true,0003
 PZ,PZ,Marquand Library Rare,,false,0003
 QA,QA,Firestone Library Resource Sharing (Staff only),,false,0003
@@ -119,7 +119,7 @@ UA,UA,UA,,false,0002
 UT,UT,Burke Library (UTS),,true,0002
 hd:AH,AH,ANDOVER HARVARD LIBRARY,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,true,0004
 hd:DL,DL,GSD LOEB LIBRARY,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,true,0004
-hd:EV,,,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,,
+hd:EV,,,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,true,
 hd:FL,FL,FINE ARTS LIBRARY,NG,true,0004
 hd:GUT,GUT,GUTMAN LIBRARY,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,true,0004
 hd:HB,HB,BAKER LIBRARY,ID;NC;ND;NE;NF;NG;NH;NI;NJ;NK;NM;NP;NZ;SR;OA;OC;OD;OE;OL;OM;ON;OP;OW;OZ,true,0004
