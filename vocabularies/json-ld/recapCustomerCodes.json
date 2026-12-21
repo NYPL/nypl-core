@@ -504,7 +504,7 @@
       ],
       "nypl:eddRequestable": {
         "@type": "XSD:boolean",
-        "@value": "false"
+        "@value": "true"
       },
       "nypl:owner": {
         "@id": "nyplOrg:0002"
@@ -2009,7 +2009,7 @@
       },
       "nypl:eddRequestable": {
         "@type": "XSD:boolean",
-        "@value": "false"
+        "@value": "true"
       },
       "nypl:owner": {
         "@id": "nyplOrg:0002"
@@ -2347,6 +2347,10 @@
     {
       "@id": "http://data.nypl.org/recapCustomerCodes/NF",
       "@type": "nypl:RecapCustomerCode",
+      "nypl:eddRequestable": {
+        "@type": "XSD:boolean",
+        "@value": "false"
+      },
       "skos:notation": "",
       "skos:prefLabel": ""
     },
@@ -2930,7 +2934,7 @@
       ],
       "nypl:eddRequestable": {
         "@type": "XSD:boolean",
-        "@value": "false"
+        "@value": "true"
       },
       "nypl:owner": {
         "@id": "nyplOrg:0001"
@@ -3745,7 +3749,7 @@
       },
       "nypl:eddRequestable": {
         "@type": "XSD:boolean",
-        "@value": "false"
+        "@value": "true"
       },
       "nypl:owner": {
         "@id": "nyplOrg:0003"
@@ -4267,6 +4271,10 @@
           "@id": "http://data.nypl.org/recapCustomerCodes/OZ"
         }
       ],
+      "nypl:eddRequestable": {
+        "@type": "XSD:boolean",
+        "@value": "true"
+      },
       "skos:notation": "",
       "skos:prefLabel": ""
     },

@@ -77,12 +77,16 @@ def spreadsheet_rows(path):
 
 def write_outfile(rows, outfile):
     rows_to_write = [
-        { 'id': row.id(), 'nypl:deliverableTo': ';'.join(row.deliverable_to) }
+        {
+            'id': row.id(),
+            'nypl:deliverableTo': ';'.join(row.deliverable_to),
+            'nypl:eddRequestable': str(row.edd).upper()
+        }
         for row in rows
     ]
 
     with open(outfile, 'w', newline='') as csvfile:
-        fieldnames = ['id', 'nypl:deliverableTo']
+        fieldnames = rows_to_write[0].keys()
         writer = csv.DictWriter(csvfile, fieldnames=fieldnames, lineterminator='\n')
 
         writer.writeheader()
